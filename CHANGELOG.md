@@ -1,5 +1,12 @@
 # Décor changelog
 
+## v0.4
+
+- The widget close button is now used as the resize anchor to make it feel
+  more natural.
+- The widget close button is no longer included in the Option-Tab keyboard focus
+  cycle. You can close a widget via the widget menu by pressing Ctrl-Return.
+
 ## v0.3
 
 - New support for `EventSource` (server-sent events) on local networks, which is
